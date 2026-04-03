@@ -36,12 +36,30 @@
 ## Структура проекта
 
 ```
-├── pipeline.py          # Основной пайплайн: камера/фото → контуры → txt → EzCad2
-├── align_camera.py      # Утилита выравнивания камеры по эталону
-├── model.pth            # Веса нейросети LaserVisionNet
-├── main.png             # Снимок с эталонного положения камеры
-├── output_contour.txt   # Пиксельные координаты контура (генерируется)
-└── output_coords_mm.txt # Координаты в мм, формат EzCad2 (генерируется)
+.
+├── LICENSE
+├── README.md
+├── model
+│   ├── data.json
+│   ├── images
+│   │   ├── 0a21dbe1-63.png
+│   │   ├── 0a4fe0cc-397.png
+│   │   ├── 0a752c75-86.png
+│   │   ├── 0a7fdfcf-241.png
+│   │   ├── 0a8cc13e-279.png
+│   │   ├── 0ab3128f-1297.png
+│   │   ├── 0ac28fe8-379.png
+│   │   ├── 0b84b55a-966.png
+│   │   ├── 0bacdf22-761.png
+│   │   └── 0c6888be-1292.png
+│   ├── model.pth # Веса нейросети LaserVisionNet
+│   └── segmodel_for_laserprocessing.ipynb
+└── pipeline
+    ├── align_camera.py # Утилита выравнивания камеры по эталону
+    ├── main.png # Снимок с эталонного положения камеры
+    ├── pipeline.py # Основной пайплайн: камера/фото → контуры → txt → EzCad2
+    ├── output_contour.txt   # Пиксельные координаты контура (генерируется)
+    └── output_coords_mm.txt # Координаты в мм, формат EzCad2 (генерируется)
 ```
 
 ## Нейросеть
